@@ -1,0 +1,59 @@
+body {
+  padding: 60px;
+}
+.a1 {
+  display: flex;
+  justify-content: space-between;
+}
+.a3 {
+  display: flex;
+  gap: 30px;
+}
+.main-img img {
+  width: 1270px;
+}
+.main2 {
+  margin-top: 40px;
+  margin-left: 5px;
+}
+
+.main3 {
+  margin-top: 40px;
+  width: 300px;
+}
+.top {
+  display: flex;
+  gap: 30px;
+}
+.main-img {
+  /* height: ; */
+}
+.log {
+  display: flex;
+  gap: 30px;
+}
+.net {
+  display: flex;
+  gap: 30px;
+}
+.blog {
+  display: flex;
+  gap: 30px;
+}
+.button {
+  display: flex;
+  gap: 30px;
+}
+.button3 {
+  display: flex;
+}
+.button4 h4 {
+}
+.button5 h4 {
+  gap: 30px;
+  margin-left: 100px;
+}
+.button5 {
+  display: flex;
+  margin-left: 650px;
+}
